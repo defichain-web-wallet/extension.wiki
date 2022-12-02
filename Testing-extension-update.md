@@ -13,3 +13,9 @@ To update the existing installation the "key" entry in the manifest.json of the 
 * navigate to Extensions/[extension_id]/[version]
 * open manifest.json and copy the value under "key" entry
 * paste the copied data to the manifest.json in the unpacked extension ([extension_dir]/manifest.json)
+
+Extension id:
+
+<img width="428" alt="Screenshot 2022-12-02 at 4 30 01 PM" src="https://user-images.githubusercontent.com/107772201/205328610-93bc7c3d-4aca-4d1f-9c1a-276eee15a2fb.png">
+
+
